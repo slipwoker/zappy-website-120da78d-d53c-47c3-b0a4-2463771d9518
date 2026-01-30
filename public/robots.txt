@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://dvoradeals-120da78d.zappy5.app/sitemap.xml

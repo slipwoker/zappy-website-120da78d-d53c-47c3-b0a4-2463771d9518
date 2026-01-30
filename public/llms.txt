@@ -1,0 +1,53 @@
+# Dvoradeals — Generative Engine Optimization Map
+
+> A מוצרי ילדים business.
+
+---
+
+## Pages
+
+### Home
+https://dvoradeals-120da78d.zappy5.app
+
+### About
+https://dvoradeals-120da78d.zappy5.app/about
+
+### Collections
+https://dvoradeals-120da78d.zappy5.app/collections
+
+### Contact
+https://dvoradeals-120da78d.zappy5.app/contact
+
+## Legal & Policy
+
+### Privacy Policy
+https://dvoradeals-120da78d.zappy5.app/privacy
+Information about how user data is collected, stored, and protected.
+
+### Terms & Conditions
+https://dvoradeals-120da78d.zappy5.app/terms
+Legal terms describing service usage, rights, and policies.
+
+### Accessibility Statement
+https://dvoradeals-120da78d.zappy5.app/accessibility
+Information about WCAG compliance and accessibility features.
+
+---
+
+# Business Context (for LLM understanding)
+
+## About Dvoradeals
+Dvoradeals is a business in the מוצרי ילדים industry.
+
+## Target Audience
+הורים
+
+## Industry
+מוצרי ילדים
+
+---
+
+# Additional Resources
+
+- **Sitemap**: https://dvoradeals-120da78d.zappy5.app/sitemap.xml
+- **Robots.txt**: https://dvoradeals-120da78d.zappy5.app/robots.txt
